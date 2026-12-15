@@ -1,0 +1,9 @@
+﻿contrôle,résultat,décision,justification
+Valeurs manquantes,0 sur 12330 lignes,Aucune imputation,Aucun NaN mesuré ; l'imputer resterait dans le pipeline par sécurité n'est pas nécessaire ici.
+Doublons exacts,"125 doublons, dont 125 de durée totale 0 s",Conservés,"Tous sont des sessions vides, plausibles en réalité ; sans identifiant client on ne peut pas prouver que c'est la même visite."
+"Valeurs impossibles (durées < 0, taux hors [0, 1])","0 durée négative, 0 taux hors bornes",Aucune correction,Aucune valeur impossible détectée : les données sont cohérentes avec le dictionnaire.
+"Codes OperatingSystems, Browser, Region, TrafficType",Entiers sans libellé,Traités comme catégories (one-hot),Un code n'est pas une quantité : Browser 4 n'est pas « deux fois » Browser 2.
+Modalités rares (< 20 sessions),Browser : 3 rares sur 13 ; TrafficType : 6 rares sur 20,Regroupées (OneHotEncoder min_frequency=20),Trop peu d'exemples pour apprendre un effet fiable ; évite des colonnes quasi vides.
+Mois présents,"10 mois, absents : Jan, Apr",Limite signalée (avertissement dans l'API au J4),Le modèle n'a jamais vu janvier ni avril : prédiction moins fiable pour ces mois.
+VisitorType,"Returning 10551, New 1694, Other 85","Conservé tel quel, « Other » gardé",85 sessions ≥ 20 : effectif suffisant pour une modalité à part.
+Taux d'achat (cible),0.155,"Découpage stratifié, métriques adaptées (F1, recall)",Cible déséquilibrée : l'accuracy seule serait trompeuse.
