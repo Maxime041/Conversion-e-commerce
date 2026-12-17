@@ -1,32 +1,29 @@
-# Contributions
+# Contributions de l’équipe MaxMag
 
-Qui a réalisé quelles étapes, jour par jour.
+**Maxime Danino, Awadi Bedja et Gurvan Godin** ont réalisé ensemble chaque étape du projet de prédiction d’achat en ligne.
 
-## Jour 1 — Comprendre, explorer et préparer les données
+Les trois premiers jours, nous nous sommes réunis autour d’un seul ordinateur par journée. Le quatrième jour, nous avons utilisé deux ordinateurs tout en continuant à travailler à trois. Le nom associé à un commit Git ne suffit donc pas à identifier tous ceux qui ont participé au travail.
 
-| Étapes | Membre(s) |
-|---|---|
-| 1.1.a – 1.1.e (problématique) | |
-| 1.2.a – 1.2.f (qualification) | |
-| 1.3.a – 1.3.f (exploration) | |
-| 1.4.a – 1.4.e (préparation) | |
-| 1.5.a – 1.5.e (régression et premier modèle) | |
-| Questions de recul | |
+## Jour 1 — Exploration et préparation des données
 
-## Jour 2 — Entraîner, comparer et choisir des algorithmes
+Sur le **PC de Maxime Danino**, nous avons défini ce que nous cherchions à prédire pour chaque session de navigation, puis contrôlé la qualité des données et étudié les comportements associés à un achat. Après avoir séparé les données d’entraînement, de validation et de test, nous avons comparé une première régression logistique à un modèle qui prédit systématiquement l’absence d’achat.
 
-| Étapes | Membre(s) |
-|---|---|
-| | |
+[Cahier de TP du jour 1](notebooks/tp/TP_J1_A.ipynb) · [Tableau de qualité](outputs/J1/tableau_qualite.csv)
 
-## Jour 3 — Évaluer, optimiser, réseau de neurones
+## Jour 2 — Comparaison des modèles et segmentation
 
-| Étapes | Membre(s) |
-|---|---|
-| | |
+Sur le **PC d’Awadi Bedja**, nous avons comparé plusieurs modèles de classification et retenu le Random Forest pour la suite du projet. Nous avons aussi regroupé les sessions en quatre profils avec K-means et étudié le taux d’achat de chaque profil.
 
-## Jour 4 — API, WebApp, tests, MLOps
+[Cahier de TP du jour 2](notebooks/tp/TP_J2_A.ipynb) · [Comparaison des modèles](outputs/J2/tableau_comparatif.csv) · [Segments](outputs/J2/segments.csv)
 
-| Étapes | Membre(s) |
-|---|---|
-| | |
+## Jour 3 — Optimisation et réseau de neurones
+
+Sur le **PC d’Awadi Bedja**, nous avons optimisé le Random Forest par validation croisée et fixé le seuil de décision à 0,63 pour maximiser le score F1. Nous avons ensuite évalué le modèle sur le jeu de test. Nous avons également entraîné un réseau de neurones et comparé ses résultats sur le jeu de validation à ceux du Random Forest et de la régression logistique.
+
+[Cahier de TP du jour 3](notebooks/tp/TP_J3_A.ipynb) · [Comparaison des trois modèles](outputs/J3/comparaison_ml_dl.csv)
+
+## Jour 4 — Application web et tests
+
+Sur les **PC d’Awadi Bedja et de Gurvan Godin**, nous avons sauvegardé le modèle et relié l’interface Streamlit à une API FastAPI pour afficher la probabilité d’achat. Nous avons vérifié les prédictions, le rejet des requêtes invalides et le comportement de l’interface lorsque l’API est indisponible.
+
+[Code de l’application](app/) · [Captures des essais](preuves_J4/) · [Résultats des tests automatisés](preuves_J4/pytest.txt)
