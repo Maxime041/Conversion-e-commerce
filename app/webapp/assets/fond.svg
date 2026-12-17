@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <!-- Fond de page MAG Sales, inspiré du fond Word de la marque (pas une copie) :
+       des rubans diagonaux en dégradé bleu qui s'effacent, des lignes de vitesse
+       et les deux diagonales bleu / rouge de la charte dans les coins.
+       Toutes les formes ont la même inclinaison ; composition symétrique autour du centre. -->
+  <defs>
+    <linearGradient id="fondPage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8FAFD"/>
+      <stop offset="1" stop-color="#EEF2F9"/>
+    </linearGradient>
+    <!-- ruban qui part du haut et s'efface vers le bas -->
+    <linearGradient id="rubanHaut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0066FF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0066FF" stop-opacity="0"/>
+    </linearGradient>
+    <!-- ruban qui part du bas et s'efface vers le haut -->
+    <linearGradient id="rubanBas" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#0066FF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0066FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#fondPage)"/>
+
+  <!-- rubans : un grand et un fin en haut à droite, leur reflet en bas à gauche -->
+  <polygon points="1000,0 1260,0 780,800 520,800" fill="url(#rubanHaut)"/>
+  <polygon points="1320,0 1390,0 990,667 920,667" fill="url(#rubanHaut)"/>
+  <polygon points="600,1000 340,1000 820,200 1080,200" fill="url(#rubanBas)"/>
+  <polygon points="280,1000 210,1000 610,333 680,333" fill="url(#rubanBas)"/>
+
+  <!-- lignes de vitesse -->
+  <g stroke="#0066FF" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round">
+    <line x1="1480" y1="260" x2="1300" y2="560"/>
+    <line x1="1540" y1="330" x2="1420" y2="530"/>
+    <line x1="120" y1="740" x2="300" y2="440"/>
+    <line x1="60" y1="670" x2="180" y2="470"/>
+  </g>
+
+  <!-- diagonales de marque (variante « Fondu ») : elles s'effacent dans le fond, comme les rubans -->
+  <defs>
+    <linearGradient id="fonduR1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E60019"/><stop offset="1" stop-color="#E60019" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fonduB1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0066FF"/><stop offset="1" stop-color="#0066FF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fonduR2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E60019"/><stop offset="1" stop-color="#E60019" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fonduB2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0066FF"/><stop offset="1" stop-color="#0066FF" stop-opacity="0"/></linearGradient>
+  </defs>
+  <polygon points="1490,0 1560,0 1320,400 1250,400" fill="url(#fonduR1)"/>
+  <polygon points="1580,0 1615,0 1375,400 1340,400" fill="url(#fonduB1)"/>
+  <polygon points="110,1000 40,1000 280,600 350,600" fill="url(#fonduR2)"/>
+  <polygon points="20,1000 -15,1000 225,600 260,600" fill="url(#fonduB2)"/>
+</svg>

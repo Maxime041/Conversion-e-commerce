@@ -1,0 +1,15 @@
+# Thème MAG Sales (charte : bleu #0066FF, rouge #E60019, nuit #101B36, gris #F2F4F7)
+[theme]
+base = "light"
+primaryColor = "#0066FF"
+backgroundColor = "#F2F4F7"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#101B36"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+headingFont = "Montserrat:https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&display=swap"
+baseRadius = "medium"
+borderColor = "#E3E7EE"
+showWidgetBorder = true
+
+[client]
+toolbarMode = "minimal"

@@ -1,0 +1,113 @@
+/* Charte MAG Sales : bleu #0066FF, rouge #E60019, nuit #101B36, gris #F2F4F7 */
+:root {
+  --bleu: #0066FF;
+  --rouge: #E60019;
+  --nuit: #101B36;
+  --gris: #F2F4F7;
+  --texte-doux: #5B6478;
+}
+
+/* ---------- On cache l'habillage Streamlit par défaut ---------- */
+header[data-testid="stHeader"],
+[data-testid="stSidebar"],
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="stToolbar"],
+[data-testid="stDecoration"],
+footer { display: none !important; }
+
+/* ---------- Fond de page : repris du fond Word de la marque (assets/fond.svg) ---------- */
+.stApp {
+  background: #F7F8FB url("__FOND__") center / cover no-repeat fixed;
+}
+.block-container { padding-top: 1.2rem; max-width: 1180px; position: relative; z-index: 1; }
+
+/* ---------- Barre du haut ---------- */
+.mag-nav {
+  display: flex; align-items: center; justify-content: space-between;
+  background: #fff; border-radius: 16px; padding: .7rem 1.4rem;
+  box-shadow: 0 2px 12px rgba(16, 27, 54, .06);
+}
+.mag-nav .gauche { display: flex; align-items: center; gap: 1rem; }
+.mag-nav img { height: 46px; }
+.mag-nav .separateur { width: 2px; height: 30px; background: var(--bleu); }
+.mag-nav .produit { font: 600 1.05rem Montserrat, sans-serif; color: var(--nuit); }
+.mag-pastille {
+  display: inline-flex; align-items: center; gap: .45rem;
+  font-size: .85rem; color: var(--texte-doux);
+  background: var(--gris); border-radius: 999px; padding: .35rem .8rem;
+}
+.mag-pastille .point { width: 9px; height: 9px; border-radius: 50%; background: #1DB954; box-shadow: 0 0 0 3px rgba(29, 185, 84, .2); }
+.mag-pastille.hs .point { background: var(--rouge); box-shadow: 0 0 0 3px rgba(230, 0, 25, .2); }
+
+/* ---------- Bandeau de marque (hero) ---------- */
+.mag-hero {
+  position: relative; overflow: hidden;
+  margin: 1.2rem 0 1.4rem; padding: 2rem 2.2rem 1.6rem;
+  border-radius: 20px; color: #fff;
+  background: linear-gradient(120deg, var(--nuit) 0%, #13275e 60%, #0b3fa8 100%);
+}
+.mag-hero .motif { position: absolute; right: 30px; bottom: 0; height: 68%; opacity: .14; }
+.mag-hero .surtitre { font: 600 .8rem Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #8FB6FF; }
+.mag-hero h1 { font: 800 2.3rem/1.15 Montserrat, sans-serif; color: #fff; margin: .3rem 0 .4rem; padding: 0; }
+.mag-hero p { color: #C9D3E8; max-width: 560px; margin: 0; }
+.mag-hero .soulignement { width: 56px; height: 4px; background: var(--rouge); border-radius: 2px; margin: .9rem 0 1.4rem; }
+.mag-scores { position: relative; display: flex; gap: .8rem; flex-wrap: wrap; }
+.mag-score {
+  background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 14px; padding: .7rem 1.1rem; min-width: 120px; cursor: help;
+}
+.mag-score .valeur { font: 800 1.6rem Montserrat, sans-serif; color: #fff; }
+.mag-score .libelle { font-size: .8rem; color: #AFC0E0; }
+.mag-hero .note { position: relative; font-size: .78rem; color: #8E9BB8; margin-top: .8rem; }
+
+/* ---------- Titres de section ---------- */
+.mag-section { display: flex; align-items: center; gap: .6rem; margin: 1.6rem 0 .8rem; }
+.mag-section h3 { font: 700 1.35rem Montserrat, sans-serif; color: var(--nuit); margin: 0; padding: 0; }
+.mag-section .trait { flex: 1; height: 2px; background: linear-gradient(90deg, var(--bleu), transparent); margin-left: .6rem; }
+
+/* ---------- Cartes du formulaire ---------- */
+[class*="st-key-carte"] {
+  background: #fff; border: none !important; border-radius: 18px !important;
+  box-shadow: 0 2px 14px rgba(16, 27, 54, .06); padding: 1.1rem 1.1rem .6rem !important;
+}
+.mag-carte-titre { display: flex; align-items: center; gap: .7rem; margin-bottom: .3rem; }
+.mag-carte-titre .icone {
+  width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--bleu), #3D8BFF); color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 102, 255, .25);
+}
+.mag-carte-titre .icone svg { width: 22px; height: 22px; }
+.mag-carte-titre .nom { font: 700 1.05rem Montserrat, sans-serif; color: var(--nuit); }
+.mag-carte-titre .aide { font-size: .78rem; color: var(--texte-doux); }
+
+/* ---------- Encadré limites ---------- */
+.mag-limites {
+  display: flex; gap: .8rem; align-items: flex-start;
+  background: #fff; border-left: 4px solid var(--bleu); border-radius: 12px;
+  padding: .8rem 1rem; color: var(--texte-doux); font-size: .9rem;
+}
+.mag-limites svg { flex: none; width: 20px; height: 20px; color: var(--bleu); margin-top: 2px; }
+.mag-limites b { color: var(--nuit); }
+
+/* ---------- Bouton principal ---------- */
+.stButton button[kind="primary"] {
+  background: linear-gradient(90deg, var(--bleu), #2F7BFF); border: none;
+  border-radius: 14px; padding: .8rem 0; box-shadow: 0 6px 16px rgba(0, 102, 255, .3);
+}
+.stButton button[kind="primary"] p { font: 700 1.05rem Montserrat, sans-serif; }
+.stButton button[kind="primary"]:hover { filter: brightness(1.08); }
+
+/* ---------- Carte résultat ---------- */
+.mag-resultat {
+  background: #fff; border-radius: 18px; padding: 1.4rem 1.6rem; margin-top: .6rem;
+  border-left: 8px solid var(--mag-couleur); box-shadow: 0 2px 14px rgba(16, 27, 54, .06);
+}
+.mag-resultat .decision { font: 700 1.3rem Montserrat, sans-serif; color: var(--nuit); }
+.mag-resultat .proba { font: 800 3rem Montserrat, sans-serif; color: var(--mag-couleur); line-height: 1.1; }
+.mag-jauge { position: relative; height: 14px; background: #E3E7EE; border-radius: 7px; margin: 1.1rem 0 .4rem; }
+.mag-jauge .rempli { height: 100%; border-radius: 7px; background: var(--mag-couleur); }
+.mag-jauge .seuil { position: absolute; top: -6px; width: 3px; height: 26px; background: var(--nuit); }
+.mag-legende { display: flex; justify-content: space-between; color: var(--texte-doux); font-size: .85rem; }
+
+/* ---------- Pied de page ---------- */
+.mag-pied { text-align: center; color: var(--texte-doux); font-size: .8rem; margin: 2.5rem 0 1rem; }
