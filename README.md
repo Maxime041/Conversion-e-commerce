@@ -1,5 +1,7 @@
 # Kit projet A — AI-Powered Digital Marketing & Conversion Prediction
 
+![alt text](preuves_J4/4.4_accueil_1.png)
+
 ## Objectif
 Estimer, pour une session de navigation, la probabilité qu'elle se termine par un achat (`Revenue`),
 afin de cibler les sessions à relancer (offre, chat, rappel panier).
@@ -78,6 +80,9 @@ Seuil de décision : **0.63** (maximum du F1 sur les probabilités hors échanti
 ![Champ en trop](preuves_J4/4.3.b_4_champ_en_trop_422.png)
 
 ### Interface Streamlit (4.4)
+**Accueil** : pastille d'état de l'API, scores du modèle sur le test, limites affichées en permanence.
+![Accueil](preuves_J4/4.4_accueil.png)
+
 **Prédiction** : 79.0 %, « Achat probable ».
 ![Prédiction](preuves_J4/4.4.b_prediction.png)
 
